@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House & Harmony</title>
+    <link rel="stylesheet" href="/css/chair.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="container">
+            <div class="logo-section">
+                <div class="css-logo">
+                    <div class="sofa-base"></div>
+                    <div class="pillow-left"></div>
+                    <div class="pillow-right"></div>
+                    <div class="sofa-leg"></div>
+                    <div class="sofa-leg"></div>
+                </div>
+                <span class="logo">House & Harmony</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Каталог</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Диваны и кресла</a></li>
+                            <li><a href="#">Кровати и матрасы</a></li>
+                            <li><a href="#">Шкафы и стеллажи</a></li>
+                            <li><a href="#">Комоды и тумбы</a></li>
+                            <li><a href="#">Столы и стулья</a></li>
+                            <li><a href="#">Ковры</a></li>
+                            <li><a href="#">Освещение</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="container product-detail-page">
+            <div class="product-main-section">
+                <div class="product-images">
+                    <div class="main-image-container">
+                        <img src="/img/стул1.jpg" alt="Стул Лофт" class="main-image" id="mainImage">
+                        <button class="carousel-btn next-btn" onclick="changeImage()">→</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h1 class="product-title">Стул Лофт</h1>
+                    <p class="product-subtitle">Индустриальная эстетика в вашем пространстве</p>
+                    
+                    <div class="product-price-section">
+                        <span class="current-price">5 000 руб.</span>
+                    </div>
+                    <div class="product-features">
+                        <h3>Характеристики:</h3>
+                        <ul>
+                            <li><strong>Материал:</strong> Массив сосны</li>
+                            <li><strong>Каркас:</strong> Металл</li>
+                            <li><strong>Высота:</strong> 80 см</li>
+                            <li><strong>Ширина:</strong> 35 см</li>
+                            <li><strong>Глубина:</strong> 35 см</li>
+                            <li><strong>Стиль:</strong> Лофт, индустриальный</li>
+                            <li><strong>Страна производства:</strong> Россия</li>
+                        </ul>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">Добавить в корзину</button>
+                        <button class="btn-buy-now">Купить сейчас</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-description-full">
+                <h3>Описание:</h3>
+                <p>Откройте дверь в мир стиля и комфорта со стулом Лофт, идеальным сочетанием натуральной красоты дерева и прочности металла. Этот уникальный предмет мебели, созданный для любителей лофт и индустриального шика, обязательно станет центром внимания в вашем интерьере.</p>
+                
+                <div class="image-text-wrapper">
+                    <img src="img/eko.jpg" alt="Экологичное производство">
+                    <div class="text-content">
+                        <p>Изготовленный из высококачественного массива дерева, каждый стул имеет уникальную текстуру и оттенок, что делает его не только функциональным предметом мебели, но и произведением искусства. Металлическая основа обеспечивает выдающуюся прочность и стабильность, гарантируя долговечность использования.</p>
+                    </div>
+                </div>
+                
+                <p>Благодаря своему универсальному дизайну стул Лофт легко вписывается как в современные, так и в более традиционные интерьеры. Его можно успешно использовать как на кухне или в барной зоне, так и в качестве дополнительного сидения в гостиной или рабочем пространстве.</p>
+                <div class="image-text-wrapper">
+                    <img src="img/del.png" alt="Доставка">
+                    <div class="text-content">
+                        <p>Производитель данного шедевра — компания с безупречной репутацией на рынке мебели, что является гарантией высокого качества и эксклюзивности продукции. Купить стул Лофт можно в нашем интернет-магазине по привлекательной цене. Мы предлагаем быструю доставку по Санкт-Петербургу (Спб) и другим регионам.</p>
+                    </div>
+                </div>
+                <p>Не упустите возможность добавить элемент индустриального шика в свой интерьер со стулом Лофт. Это не только практичное приобретение, но и значительное эстетическое обогащение для любого пространства.</p>
+            </div>
+        
+            <section class="similar-products">
+                <h2>Похожие товары</h2>
+                <div class="similar-products-grid">
+                    <div class="unit">
+                        <a href="#" class="product-card">
+                            <img src="/img/стул_4.jpg" alt="Стул Корнер">
+                            <div class="product-info">
+                                <h5 class="product-name">Стул Корнер</h5>
+                                <p class="product-description">Уголок индустриальной эстетики</p>
+                                <p class="product-price">6 000 руб.</p>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="unit">
+                        <a href="#" class="product-card">
+                            <img src="/img/стул_5.png" alt="Стул Кобра">
+                            <div class="product-info">
+                                <h5 class="product-name">Стул Кобра</h5>
+                                <p class="product-description">Металлический каркас — как скелет современного искусства</p>
+                                <p class="product-price">4 500 руб.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="blocks container">
+                <div>
+                    <span class="logo">House & Harmony</span>
+                </div>
+                <div>
+                    <h5>Помощь</h5>
+                    <ul>
+                        <li>Оплата</li>
+                        <li>Возврат</li>
+                        <li>Доставка</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5>Контакты</h5>
+                    <p>г. Санкт-Петербург, Лиговский просп., 30</p>
+                    <p>+7 (812) 644 - 44 - 44</p>
+                </div>
+
+            </div>
+            <hr>
+            <p>© Ноuse & Harmony, 2025. Все права защищены. </p>
+        </footer>
+    </div>
+    <script src="/js/chair.js"></script>
+</body>
+</html>
